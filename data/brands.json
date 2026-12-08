@@ -1,0 +1,21 @@
+{
+  "evergreen": {
+    "name": "Evergreen",
+    "voice": "Warm, practical and concise. No urgency, superlatives or unverified environmental claims.",
+    "cta": "Explore the collection.",
+    "documents": [
+      {
+        "id": "voice-1",
+        "text": "Evergreen speaks warmly and practically. Use concise sentences. Avoid pressure, discounts and unsupported claims."
+      },
+      {
+        "id": "catalog-1",
+        "text": "Evergreen offers everyday bags and accessories. Refer only to the product name supplied; materials and pricing are not verified."
+      },
+      {
+        "id": "visual-1",
+        "text": "Visual identity: forest green and soft sage, minimal composition, natural light. No text overlays or logos in generated imagery."
+      }
+    ]
+  }
+}
