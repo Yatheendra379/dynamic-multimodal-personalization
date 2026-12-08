@@ -1,5 +1,11 @@
 # Dynamic Multi-Modal Personalization
 
+Live browser demo: https://multimodal-personalization-379.web.app
+
+Repository: https://github.com/Yatheendra379/dynamic-multimodal-personalization
+
+The hosted page is explicitly a browser fallback demo; the Python API and model services are not deployed there. See [submission guide and Loom script](docs/SUBMISSION.md) for run commands, deployment scope and a narration script.
+
 FastAPI service for behavior-based text and image marketing content using locally hosted models. No proprietary generation API is required. Interactive API documentation: http://localhost:8000/docs.
 
 ## Run
@@ -12,6 +18,8 @@ source .venv/bin/activate
 pip install -r requirements-dev.txt
 uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
+
+Open http://127.0.0.1:8000/ for the local studio, which connects to the same-origin API.
 
 The API runs immediately with labeled deterministic fallbacks when models are unavailable. To enable actual AI generation, install Ollama separately, then run:
 
